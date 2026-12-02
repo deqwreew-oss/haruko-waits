@@ -6,8 +6,8 @@
 *3D first-person psychological anime adventure running natively in the browser with full RU/EN localization and dual voice acting*
 
 <p>
-  <a href="https://github.com/deqwreew-oss/haruko-waits/releases/tag/v1.0.0">
-    <img src="https://img.shields.io/badge/Download-Haruko--Zhdet.html%20(181.75%20MB)-ff7ea8?style=for-the-badge&logo=github" alt="Download Release v1.0.0">
+  <a href="https://github.com/deqwreew-oss/haruko-waits/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Haruko--Zhdet.html%20(181.75%20MB)-ff7ea8?style=for-the-badge&logo=github" alt="Download Latest Release">
   </a>
   <img src="https://img.shields.io/badge/Three.js-WebGL%202-8b5cf6?style=for-the-badge" alt="Three.js WebGL 2">
   <img src="https://img.shields.io/badge/Lang-RU%20%7C%20EN%20(Text%20%2B%20Voice)-f472b6?style=for-the-badge" alt="RU & EN">
@@ -19,11 +19,22 @@
 
 ---
 
+## Авторы и атрибуция / Credits & Attribution
+
+- **3D-модель персонажа / 3D Character Model:** **Kley** ([@Kleymir_Art](https://x.com/Kleymir_Art) · main: [@Kleymir_](https://x.com/Kleymir_))
+  - Оригинальные работы и поддержка автора / Original artist & support links: **[Patreon](https://patreon.com/kleymirabal)** · **[Fanbox](https://kleymir.fanbox.cc)**
+  - Все права на 3D-модель персонажа принадлежат оригинальному автору (Kley). Проект является некоммерческим экспериментом; по первому требованию правообладателя модель будет незамедлительно удалена.
+  - *All rights to the 3D character model belong to the original artist (Kley). This is a non-commercial experimental project; if the rights holder requests removal, the model will be taken down immediately.*
+- **Локации, шейдеры, сюжет, анимация и процедурный звук / Environments, shaders, story, animation & procedural audio:** созданы процедурно кодом (Three.js + WebGL 2 + Rapier3D + Web Audio).
+- **Озвучка / Voice Synthesis:** Fish Audio (`s2.1-pro-free`).
+
+---
+
 ## Скачать готовую игру / Download Standalone Game
 
 Готовый автономный однофайловый билд **`Haruko-Zhdet.html`** (`~181.75 МБ`, работает полностью офлайн — достаточно открыть двойным кликом в браузере) прикреплён к релизу:
 
-- **[GitHub Release v1.0.0 — Скачать Haruko-Zhdet.html](https://github.com/deqwreew-oss/haruko-waits/releases/tag/v1.0.0)**
+- **[GitHub Releases — Скачать актуальный Haruko-Zhdet.html](https://github.com/deqwreew-oss/haruko-waits/releases/latest)**
 
 *(В самом репозитории лежат распакованные исходники и все 481 ресурс по отдельности — каждый файл меньше 40 МБ.)*
 

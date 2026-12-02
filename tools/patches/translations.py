@@ -176,7 +176,7 @@ EN_EXACT = {
 
     # === Credits ===
     "Идея и героиня": "Concept & Heroine",
-    "Модель Харуко — автор проекта": "Haruko 3D model — project author",
+    "3D-модель персонажа — Kley (@Kleymir_Art)": "Character 3D model — Kley (@Kleymir_Art)",
     "Игра": "Game",
     "Сценарий, локации, анимация и код": "Story, environments, animation, and code",
     "созданы вместе с Claude (Anthropic)": "created together with Claude (Anthropic)",
