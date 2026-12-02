@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b1929"/>
+      <stop offset="52%" stop-color="#3c2239"/>
+      <stop offset="100%" stop-color="#24172b"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="18%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#ff8fb3" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ff8fb3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="84%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8fb3" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ff8fb3"/>
+      <stop offset="50%" stop-color="#ffd1e2"/>
+      <stop offset="70%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8fb3" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#ffd6e5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="166" rx="22" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="166" rx="22" fill="url(#glowL)"/>
+  <rect x="2" y="2" width="1196" height="166" rx="22" fill="url(#glowR)"/>
+  <circle cx="115" cy="48" r="2.2" fill="#ffd6e7" opacity="0.6"/>
+  <circle cx="176" cy="126" r="1.6" fill="#ff9ec0" opacity="0.5"/>
+  <circle cx="1040" cy="42" r="2" fill="#e9d5ff" opacity="0.55"/>
+  <circle cx="1095" cy="118" r="2.6" fill="#ff9ec0" opacity="0.45"/>
+  <circle cx="968" cy="134" r="1.4" fill="#ffd6e7" opacity="0.5"/>
+  <text x="600" y="74" text-anchor="middle" fill="#fff5f8" font-family="'Segoe UI', 'Nunito', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="2">
+    Haruko Waits
+  </text>
+  <rect x="330" y="94" width="540" height="2" rx="1" fill="url(#accent)"/>
+  <path d="M600 101 C594 97 594 90 597.5 90 C599 90 600 91.5 600 92.5 C600 91.5 601 90 602.5 90 C606 90 606 97 600 101 Z" fill="#ff8fb3"/>
+  <text x="600" y="132" text-anchor="middle" fill="#f3d2e0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0.6">
+    3D first-person psychological anime game in the browser (Three.js + WebGL 2)
+  </text>
+</svg>
