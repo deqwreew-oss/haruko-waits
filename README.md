@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://haruko-waits-vercel.vercel.app/">
-    <img src="https://img.shields.io/badge/▶%20PLAY%20IN%20BROWSER-haruko--waits--vercel.vercel.app-ff5c97?style=for-the-badge&logo=vercel&logoColor=white" alt="Play in Browser">
+    <img src="docs/art/play-banner-en.png" alt="Play Haruko Waits right in your browser at haruko-waits-vercel.vercel.app" width="100%">
   </a>
 </p>
 
@@ -33,7 +33,7 @@
 > **Play right now without downloading anything:** **[https://haruko-waits-vercel.vercel.app/](https://haruko-waits-vercel.vercel.app/)**  
 > Prefer playing completely offline? Grab the single self-contained **`Haruko-Zhdet.html`** (`~182 MB`) from **[Latest Release (v1.0.1)](https://github.com/deqwreew-oss/haruko-waits/releases/latest)** and open it in Chrome, Edge, or Firefox.
 
----
+<img src="docs/art/divider.svg" alt="" width="100%">
 
 ## How it was made
 
@@ -42,7 +42,7 @@ This game was made in **one shot** plus **one optimization pass**:
 1. **One-shot with Sonnet Next:** the entire game (3D rooms, lighting, shaders, story, music, sound effects, UI) was generated from a single prompt ([`prompt/MISIDEen_30k.md`](prompt/MISIDEen_30k.md)) using a few subagents. The only external assets given were the 3D character model and Fish Audio TTS.
 2. **Optimization pass with Gemini 4 Neon:** a follow-up pass was done strictly to optimize performance (~120 FPS average) and polish rough edges (English translation & voiceover, hair/shirt fixes, wall occlusion, 4K WebGL 2 speedups) so players get a smooth experience. **Nothing else was rebuilt** — Neon did not change the character model, story, locations, or core game.
 
----
+<img src="docs/art/divider.svg" alt="" width="100%">
 
 ## Screenshots
 
@@ -76,7 +76,7 @@ This game was made in **one shot** plus **one optimization pass**:
   <sub><b>Dreamcore</b> — floating apartment fragments, sakura arch, and stopped 17:40 clock</sub>
 </p>
 
----
+<img src="docs/art/divider.svg" alt="" width="100%">
 
 ## What's included
 
@@ -87,7 +87,7 @@ This game was made in **one shot** plus **one optimization pass**:
 | **Full RU & EN** | Switch **RU \| EN** anytime in the menu or settings. Translates all UI, subtitles, notes, 3D wall posters, and voice lines (224 RU + 224 EN with lip-sync). |
 | **Polish & Bug Fixes** | Fixed white t-shirt fit, smooth framerate-independent hair physics (30–240+ FPS), and proper wall/door occlusion so objects never highlight through walls. |
 
----
+<img src="docs/art/divider.svg" alt="" width="100%">
 
 ## Run locally & about `src/`
 
@@ -107,7 +107,7 @@ python tools/pack_singlefile.py
 > [!NOTE]
 > **Why is `src/main.js` minified?** It is the standard Vite production bundle unpacked from `Haruko-Zhdet.html` so every file stays under GitHub's 100 MB limit (not obfuscation, not malware). The game runs 100% offline with zero external network requests and loads everything from `./assets/`. All readable patch scripts and the packer are in [`tools/`](tools/).
 
----
+<img src="docs/art/divider.svg" alt="" width="100%">
 
 ## Credits
 
