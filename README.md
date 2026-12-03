@@ -8,7 +8,7 @@
 # Haruko Waits
 
 **3D first-person psychological anime game running right in the browser**  
-*Three.js · WebGL 2 · Rapier3D · Web Audio · RU & EN (Text + Voice)*
+*Three.js · WebGL 2 · Rapier3D · Web Audio · RU, EN & PT-BR text · RU & EN voices*
 
 <p>
   <a href="https://haruko-waits-vercel.vercel.app/">
@@ -84,7 +84,7 @@ This game was made in **one shot** plus **one optimization pass**:
 | :--- | :--- |
 | **Play Online or Offline** | Instant browser launch at **[haruko-waits-vercel.vercel.app](https://haruko-waits-vercel.vercel.app/)** or 100% offline via single-file `Haruko-Zhdet.html`. |
 | **~120 FPS & 4K Presets** | `Max`, `High`, `Medium`, and `Low` presets, render scale slider (`50%–100%`), FPS counter, and `v1.0.1` WebGL 2 fixes (removed MSAA stencil stall, smart shadow updates, closed-door mirror culling). |
-| **Full RU & EN** | Switch **RU \| EN** anytime in the menu or settings. Translates all UI, subtitles, notes, 3D wall posters, and voice lines (224 RU + 224 EN with lip-sync). |
+| **RU, EN & PT-BR text** | Switch **RU \| EN \| PT** from the menu or settings. Brazilian Portuguese covers the interface, subtitles, notes, and in-world text. Voice acting is available in Russian and English (224 lines each, with lip-sync). |
 | **Polish & Bug Fixes** | Fixed white t-shirt fit, smooth framerate-independent hair physics (30–240+ FPS), and proper wall/door occlusion so objects never highlight through walls. |
 
 <img src="docs/art/divider.svg" alt="" width="100%">
