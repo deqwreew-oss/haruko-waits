@@ -858,7 +858,7 @@ void main(){
     js = replace_once(
         js,
         'const i=A.objects.mirrorReflector;if(i){const B=i.onBeforeRender;let o=0;i.onBeforeRender=(...Q)=>{o++%2===0&&B.apply(i,Q)}}',
-        'const i=A.objects.mirrorReflector;if(i){const B=i.onBeforeRender;let o=0;i.onBeforeRender=(...Q)=>{if(this.menuMode)return;const q=YE[this.engine.quality];if(q&&!q.mirror)return;const cam=Q[2]?.position;if(cam&&(cam.x>.2||cam.z<-1||cam.z>3.8))return;if(A.objects.mirrorFog?.level>.92)return;o++%3===0&&B.apply(i,Q)}}',
+        'const i=A.objects.mirrorReflector;if(i){const B=i.onBeforeRender;let o=0;i.onBeforeRender=(...Q)=>{if(Q[1]?.overrideMaterial||this.menuMode)return;const q=YE[this.engine.quality];if(q&&!q.mirror)return;const cam=Q[2]?.position;if(cam&&(cam.x>.2||cam.z<-1||cam.z>3.8))return;if(A.objects.mirrorFog?.level>.92)return;o++%3===0&&B.apply(i,Q)}}',
         'opt_mirror_cull'
     )
 
